@@ -47,7 +47,7 @@ export default function Navbar() {
             <button type="button" className="nav-link" onClick={() => handleNavClick('sponsors')}>Sponsors</button>
             <a
               className="ui orange button"
-              href="https://mlh.io"
+              href="https://events.mlh.com/events/15885-code-for-change-2027"
               target="_blank"
               rel="noopener noreferrer"
             >
